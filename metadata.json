@@ -1,0 +1,6 @@
+{
+  "name": "ProCalc PWA",
+  "description": "100% offline-capable scientific and fraction calculator PWA with arbitrary-precision math engine, smart percentages, stacked fractions, and persistent history.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
